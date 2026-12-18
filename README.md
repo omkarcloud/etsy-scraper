@@ -451,7 +451,7 @@ No. We handle the scraping infrastructure — you call a normal REST API and nev
 
 ## More E-commerce & Data Scrapers: Amazon & Google Maps
 
-- **[Amazon Scraper API](https://github.com/omkarcloud/amazon-scraper)** — the same clean JSON for Amazon: product search, full product details, category browsing, and top reviews across 24 marketplaces. Compare a handmade product's Etsy price against its mass-market Amazon equivalent.
+- **[Amazon Scraper](https://github.com/omkarcloud/amazon-scraper)** — the same clean JSON for Amazon: product search, full product details, category browsing, and top reviews across 24 marketplaces. Compare a handmade product's Etsy price against its mass-market Amazon equivalent.
 
 - **[Google Maps Scraper (3,100+ GitHub Stars)](https://github.com/omkarcloud/google-maps-scraper)** — need tens of thousands of leads? Type a niche and a city ("dentists in New York") and get every matching business as a ready-to-call lead list — name, address, phone, website, emails, rating, and reviews. The free tier alone pulls up to 100K leads a month, enough to run your entire outreach pipeline on $0.
 
