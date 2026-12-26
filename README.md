@@ -24,7 +24,7 @@ Etsy Scraper turns any keyword into clean JSON, pulled live from Etsy — no blo
 
 It works across **26 Etsy regional sites** — `us`, `uk`, `de`, `fr`, `jp`, `in`, `au`, and 19 more — and prices come back numeric in the locale's home currency, or converted to any display currency you pick (`USD`, `EUR`, `GBP`, `INR`, ...).
 
-- **Rated Excellent — 4.6 based on 25 reviews** on [Trustpilot](https://www.trustpilot.com/review/omkar.cloud). Our open source work is sponsored by [1000+ devs on GitHub](https://github.com/sponsors/omkarcloud).
+- **Rated Excellent — 4.7 based on 37 reviews** on [Trustpilot](https://www.trustpilot.com/review/omkar.cloud). Our open source work is sponsored by [1000+ devs on GitHub](https://github.com/sponsors/omkarcloud).
 
 [![Try the Etsy Scraper API in the live playground — free, no signup](https://img.shields.io/badge/%E2%96%B6%20Playground-Run%20a%20live%20request%2C%20free-brightgreen?style=for-the-badge)](https://www.omkar.cloud/tools/etsy-scraper/playground?utm_source=github&utm_medium=cpc&utm_content=badge)
 
@@ -462,7 +462,7 @@ No. We handle the scraping infrastructure — you call a normal REST API and nev
 Built by developers, for developers — when you reach out, you talk to the engineers who built the API, not a support script. Message us anytime and we'll solve your query within 1 working day.
 
 
-[![Contact Us on WhatsApp about Etsy Scraper](https://raw.githubusercontent.com/omkarcloud/assets/master/images/whatsapp-us.png)](https://api.whatsapp.com/send?phone=918178804274&text=I%20have%20a%20question%20about%20the%20Etsy%20Scraper%20API.)
+[![Contact Us on WhatsApp about Etsy Scraper](https://raw.githubusercontent.com/omkarcloud/assets/master/images/whatsapp-us.png)](https://www.omkar.cloud/l/etsy-scraper-github-whatsapp)
 
 Email: [happy.to.help@omkar.cloud](mailto:happy.to.help@omkar.cloud?subject=Etsy%20Scraper%20API%20Question)
 
